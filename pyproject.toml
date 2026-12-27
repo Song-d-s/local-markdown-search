@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-markdown-search"
+version = "0.1.0"
+description = "Offline full-text Markdown search with SQLite FTS5."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+keywords = ["markdown", "search", "sqlite", "local-first", "fts5", "notes"]
+classifiers = ["Development Status :: 3 - Alpha", "Environment :: Console", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+local-markdown-search = "local_markdown_search.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
