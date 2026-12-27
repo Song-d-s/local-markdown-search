@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,10 +8,17 @@ version = "0.1.0"
 description = "Offline full-text Markdown search with SQLite FTS5."
 readme = "README.md"
 requires-python = ">=3.10"
-license = {file = "LICENSE"}
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = []
 keywords = ["markdown", "search", "sqlite", "local-first", "fts5", "notes"]
 classifiers = ["Development Status :: 3 - Alpha", "Environment :: Console", "Programming Language :: Python :: 3"]
+
+[project.urls]
+Homepage = "https://github.com/havocxdd/local-markdown-search"
+Repository = "https://github.com/havocxdd/local-markdown-search"
+Issues = "https://github.com/havocxdd/local-markdown-search/issues"
+Changelog = "https://github.com/havocxdd/local-markdown-search/blob/main/CHANGELOG.md"
 
 [project.scripts]
 local-markdown-search = "local_markdown_search.cli:main"

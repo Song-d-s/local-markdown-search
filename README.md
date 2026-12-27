@@ -1,5 +1,38 @@
 # Local Markdown Search
 
+Search a private Markdown knowledge base locally with SQLite FTS5, incremental indexing and ranked snippets.
+
+**Status:** alpha · MIT license · self-contained CLI
+
+[Quick demo](docs/demo.md) · [Report an issue](https://github.com/havocxdd/local-markdown-search/issues) · [Contribute](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
+
+![Terminal demonstration; text version available in docs/demo.md](docs/demo.svg)
+
+## Install directly from GitHub
+
+With Git and Python installed, try the latest source without cloning manually:
+
+```bash
+python -m pip install "git+https://github.com/havocxdd/local-markdown-search.git"
+local-markdown-search --help
+```
+
+Prefer isolated CLI tools? If you already use pipx, run `pipx install "git+https://github.com/havocxdd/local-markdown-search.git"`.
+
+The project is not being advertised as a published PyPI package. For the included example files, clone the repository instead:
+
+```bash
+git clone https://github.com/havocxdd/local-markdown-search.git
+cd local-markdown-search
+python -m pip install .
+```
+
+## Who this is for
+
+- Find notes across a folder without uploading the contents to any service.
+- Re-index a documentation collection after edits and search it from scripts using JSON.
+
+
 A dependency-free terminal search engine for your Markdown notes, docs and knowledge base. Search text entirely offline with SQLite FTS5; no embeddings API, hosted index, model or account required.
 
 ## Quick start
@@ -47,3 +80,10 @@ python -m unittest discover -s tests -v
 ```
 
 MIT license. Initial alpha.
+
+## Related tools
+
+- [agent-skill-lint](https://github.com/havocxdd/agent-skill-lint)
+- [adb-fieldkit](https://github.com/havocxdd/adb-fieldkit)
+
+[Find a beginner-friendly contribution](https://github.com/havocxdd/local-markdown-search/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) or share a real reproducible use case.
